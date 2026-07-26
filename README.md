@@ -28,12 +28,15 @@
 </div>
 
 <br/> 
-<br/> 
 
+<div align="center">
 <a href="https://github.com/AstraBert">
     <img src="https://github-stats-alpha.vercel.app/api?username=AstraBert&cc=22272e&tc=37BCF6&ic=fff&bc=0000">
     <img src="https://streak-stats.demolab.com?user=AstraBert&theme=dark" alt="GitHub Streak" />
 </a>
+</div>
+
+<br/> 
 
 💡 &nbsp;I like automation, simple and yet elegant solutions to everyday problems\
 🌱 &nbsp;I'm cooking and experimenting with AI, python, agentic systems, and data-oriented solutions\
