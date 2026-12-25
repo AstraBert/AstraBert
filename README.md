@@ -39,9 +39,9 @@
 <br/> 
 
 💡 &nbsp;I like automation, simple and yet elegant solutions to everyday problems\
-🌱 &nbsp;I'm cooking and experimenting with AI, python, agentic systems, and data-oriented solutions\
-💞️ &nbsp;I’m looking to collaborate on open-source AI projects\
-💭 &nbsp;I'm determined to democratise the access to AI, create helpful technology and advance the open source community\
+🌱 &nbsp;I'm cooking and experimenting with AI search performance and infrastructure, systems programming and language development\
+💞️ &nbsp;I’m looking to collaborate on open-source projects\
+💭 &nbsp;I'm determined to create helpful technology and advance the open source community\
 📄 &nbsp;Please have a look at [website](https://clelia.dev) or find me on [LinkedIn](https://www.linkedin.com/in/clelia-astra-bertelli-583904297/): I'm open to feedback and suggestions!\
 🥰 &nbsp;Looking for way to support me and my work? Find everything in [my sponsor page](https://github.com/sponsors/AstraBert)!
 
